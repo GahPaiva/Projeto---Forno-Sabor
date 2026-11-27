@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cardápio | Forno & Sabor</title>
+
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/cardapio.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="src/img/Logo - Forno & Sabor.png" alt="Forno & Sabor">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="index.html#sobre">Nossa história</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+            <button class="cart-button" id="abrir-carrinho">
+                <span>🛒</span>
+                <span>Carrinho</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="menu-banner">
+            <span>FORNO & SABOR</span>
+            <h1>Nosso <strong>Cardápio</strong></h1>
+            <p>Sabores especiais preparados para transformar qualquer momento.</p>
+        </section>
+
+        <section class="menu-section" id="pizzas">
+
+            <div class="menu-title">
+                <span>FEITAS COM INGREDIENTES SELECIONADOS</span>
+                <h2>Escolha seu <strong>sabor favorito</strong></h2>
+            </div>
+
+            <div class="menu-tabs">
+
+                <button class="tab-button" data-category="combos">
+                    Combos
+                </button>
+
+                <button class="tab-button active" data-category="salgadas">
+                    Pizzas Salgadas
+                </button>
+
+                <button class="tab-button" data-category="doces">
+                    Pizzas Doces
+                </button>
+
+                <button class="tab-button" data-category="bebidas">Bebidas</button>
+
+            </div>
+
+            <div class="pizza-grid" id="pizza-grid"></div>
+
+            <div class="cart-overlay" id="cart-overlay"></div>
+
+            <aside class="cart-panel" id="cart-panel">
+                <div class="cart-header">
+                    <h2>Meu carrinho</h2>
+                    <button id="fechar-carrinho">✕</button>
+                </div>
+
+                <div class="cart-items" id="cart-items">
+                    <p class="cart-empty">Seu carrinho está vazio.</p>
+                </div>
+
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <strong id="cart-total">R$ 0,00</strong>
+                    </div>
+
+                    <button id="finalizar-pedido">
+                        Finalizar pedido
+                    </button>
+                </div>
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <p>FORNO & SABOR © 2026</p>
+        <p>O sabor que reúne pessoas.</p>
+    </footer>
+
+    <script src="src/js/cardapio.js"></script>
+
+</body>
+
+</html>
